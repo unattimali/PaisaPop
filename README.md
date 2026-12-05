@@ -1,51 +1,61 @@
 # 💸 PaisaPop
 
-### Spend Smart. Earn Rewards. Live More. ✨
+### ✨ Spend Smart. Earn Rewards. Live More.
 
-**PaisaPop** is a Gen Z-focused personal finance Android application designed to make money management interactive, rewarding and fun.
+**Your Money. Your Goals. Your Rules.**
 
-It combines expense tracking, budget management, savings goals, gamified financial missions and a rewards system in one modern mobile application.
+PaisaPop is a modern, Gen Z-focused personal finance application designed to make managing money smarter, simpler and more engaging.
+
+From tracking everyday expenses to achieving savings goals, completing financial challenges and earning virtual rewards, PaisaPop brings personal finance and gamification together in one interactive experience.
+
+📱 **Android App** &nbsp; | &nbsp; 💻 **Laptop Web Experience** &nbsp; | &nbsp; 🇮🇳 **Made for INR**
 
 ---
 
-## 🌟 Project Overview
+## 🌟 About the Project
 
-Managing money doesn't have to be boring!
+Managing money shouldn't feel like a boring responsibility!
 
-PaisaPop helps young adults develop better financial habits through an engaging experience featuring interactive challenges, personalised insights and achievement-based rewards.
+PaisaPop aims to help young adults build healthier financial habits through a visually engaging experience, interactive features and personalised financial insights.
+
+Whether you're saving for your dream phone, planning a trip or simply trying to control your spending, PaisaPop makes every financial milestone feel rewarding.
 
 ## ✨ Key Features
 
 ### 💳 Smart Expense Tracker
 - Track daily income and expenses.
-- Manage transactions.
-- Categorise spending.
-- Monitor transaction history.
+- Add, edit and delete transactions.
+- Organise spending into categories.
+- View transaction history.
+- Track payment methods.
 
 ### 📊 Budget Management
 - Create monthly budgets.
 - Set category-wise spending limits.
-- Monitor spending habits.
+- Monitor spending progress.
 - Receive budget alerts.
+- Understand your spending habits.
 
 ### 🎯 Savings Goals
 - Create personal savings goals.
+- Set target amounts and deadlines.
 - Track savings progress.
-- Set financial targets.
 - Celebrate completed goals.
+- Save towards things you love.
 
 ### 🔥 PaisaPop Missions
-- Daily saving challenges.
-- Weekly financial missions.
+- Daily, weekly and monthly challenges.
 - No-Spend challenges.
-- Saving streaks.
-- Earn PaisaPoints by completing missions.
+- Saving challenges.
+- Build saving streaks.
+- Earn PaisaPoints through eligible missions.
 
-### 🎁 Rewards System
-- Earn PaisaPoints.
-- Redeem virtual rewards.
-- Unlock exclusive themes and badges.
-- Explore future cashback and partner offers.
+### 🎁 PaisaPoints & Rewards
+- Earn virtual PaisaPoints.
+- Unlock exclusive badges.
+- Customise your profile.
+- Explore reward themes.
+- Discover future partner rewards.
 
 ### 🏆 Gamification
 - Achievement badges.
@@ -55,49 +65,87 @@ PaisaPop helps young adults develop better financial habits through an engaging 
 - Monthly Financial Wrapped.
 
 ### 📈 Financial Insights
-- Spending analytics.
-- Income vs. expenses.
-- Category-wise breakdown.
-- Monthly financial reports.
+- Income vs. expense analysis.
+- Category-wise spending breakdown.
+- Weekly and monthly comparisons.
+- Savings progress.
+- Personalised spending insights.
+
+### 📅 Financial Calendar
+- Explore daily financial activity.
+- View income and expenses by date.
+- Identify high-spending days.
+- Understand monthly spending patterns.
+
+### 🤖 AI Money Assistant
+An intelligent financial companion designed to help users understand their spending, explore saving opportunities and make better money decisions.
+
+### 📥 Financial Reports
+- Export transaction records.
+- Download CSV reports.
+- Generate monthly PDF summaries.
+- Review financial progress.
 
 ---
 
-## 🎨 UI/UX Design
+## 📱💻 Cross-Platform Experience
 
-PaisaPop follows a futuristic Dark Neon design language.
+PaisaPop is being developed using a shared codebase for different screen sizes.
+
+| Android 📱 | Laptop 💻 |
+|---|---|
+| Mobile-first interface | Responsive dashboard |
+| Bottom navigation | Sidebar navigation |
+| Touch-friendly controls | Wider layouts |
+| Compact financial cards | Multi-column dashboard |
+| Mobile-friendly charts | Expanded analytics |
+
+The goal is to deliver a consistent experience across devices without building two separate applications.
+
+---
+
+## 🎨 Design Philosophy
+
+PaisaPop follows a futuristic **Neon Gen Z** design language.
 
 | Design Element | Colour |
 |---|---|
-| Background | `#0B0914` |
-| Card Background | `#191329` |
-| Electric Purple | `#A855F7` |
-| Neon Pink | `#FF4FD8` |
-| Neon Blue | `#38BDF8` |
-| Primary Text | `#FFFFFF` |
+| 🌑 Background | `#0B0914` |
+| 💜 Card Background | `#191329` |
+| ⚡ Electric Purple | `#A855F7` |
+| 💗 Neon Pink | `#FF4FD8` |
+| 💙 Neon Blue | `#38BDF8` |
+| 💚 Success Green | `#4ADE80` |
+| 🤍 Primary Text | `#FFFFFF` |
 
-Design highlights:
-- Modern dark interface.
-- Neon gradients.
-- Rounded cards.
+### Design Highlights
+- Premium dark fintech interface.
+- Neon gradients and subtle glow effects.
+- Modern typography.
+- Rounded interactive cards.
+- Responsive layouts.
 - Smooth screen transitions.
-- Interactive micro-animations.
-- Premium mobile-first experience.
+- Engaging micro-interactions.
 
 ---
 
-## 🎬 Animation Experience
+## 🎬 Interactive Animation Experience
 
-PaisaPop aims to deliver a polished and interactive mobile experience.
+PaisaPop aims to make everyday financial activities feel interactive.
 
-Planned animations:
-- Animated splash screen.
-- Smooth onboarding transitions.
-- Animated balance counters.
-- Interactive charts.
-- Animated savings progress.
-- Mission completion celebrations.
-- PaisaPoints reward animations.
-- Confetti effects for achievements.
+Planned animations include:
+
+- ✨ Animated splash screen.
+- 🌈 Smooth onboarding transitions.
+- 💰 Animated balance counters.
+- 📊 Interactive financial charts.
+- 🎯 Animated savings progress.
+- 🔥 Mission completion celebrations.
+- 🪙 PaisaPoints reward animations.
+- 🎉 Achievement and goal completion effects.
+- 🎵 Financial Wrapped reveal animations.
+
+Animations will be designed with performance and accessibility in mind.
 
 ---
 
@@ -105,67 +153,72 @@ Planned animations:
 
 | Technology | Purpose |
 |---|---|
-| React Native | Mobile application |
-| Expo | Android development |
+| React Native | Application development |
+| Expo | Development and cross-platform support |
 | JavaScript | Programming language |
-| Firebase | Backend services |
-| Cloud Firestore | Database |
+| Firebase Authentication | User authentication |
+| Cloud Firestore | Cloud database |
+| React Navigation | Application navigation |
 | React Native Reanimated | Animations |
 | Lottie | Animated illustrations |
+| Lucide Icons | Interface icons |
 | Git | Version control |
-| GitHub | Project hosting |
+| GitHub | Source code hosting |
 
 ---
 
-## 📱 Platform
+## 🗺️ Development Roadmap
 
-- Android-first mobile application.
-- Designed for different Android screen sizes.
-- Indian Rupee (INR) support.
+PaisaPop is currently under active development.
 
----
-
-## 🚧 Development Roadmap
-
-- [ ] Project setup
-- [ ] Animated splash screen
-- [ ] Onboarding screens
-- [ ] Dark Neon UI design system
-- [ ] Home dashboard
-- [ ] Bottom navigation
-- [ ] Expense and income tracker
-- [ ] Budget management
-- [ ] Savings goals
-- [ ] Financial analytics
-- [ ] PaisaPop missions
-- [ ] PaisaPoints system
-- [ ] Rewards store
-- [ ] Achievement badges
-- [ ] Money Personality
-- [ ] Financial Wrapped
-- [ ] Firebase authentication
+- [x] Project concept and planning
+- [x] Initial project setup
+- [x] Neon Gen Z design direction
+- [x] Initial Home dashboard
+- [x] Five-tab navigation
+- [ ] Expo Web compatibility
+- [ ] Responsive Android and laptop layouts
+- [ ] Complete Activity screen
+- [ ] Savings Goals screen
+- [ ] Rewards screen
+- [ ] Profile and Settings
+- [ ] Financial Calendar
+- [ ] Advanced Analytics
+- [ ] Smart Transaction Search
+- [ ] PDF and CSV Reports
+- [ ] Firebase Authentication
 - [ ] Cloud Firestore integration
-- [ ] Android testing
-- [ ] Final documentation
+- [ ] AI Money Assistant
+- [ ] Financial Wrapped
+- [ ] Testing and optimisation
+- [ ] First stable release
 
 ---
 
 ## 🔐 Privacy & Security
 
-- No collection of UPI PINs or banking passwords.
-- Secure handling of user information.
-- Financial data validation.
+Financial information deserves careful protection.
+
+PaisaPop aims to follow these principles:
+
+- Secure user authentication.
+- User-specific financial records.
+- Input validation and accurate calculations.
+- No collection of UPI PINs, OTPs or banking passwords.
+- Separation of virtual rewards points from real money.
 - Privacy-conscious application design.
 
-Real-world cashback and external rewards are planned future features and will require suitable funding and partnerships.
+Real cashback and external rewards are future possibilities and will require suitable funding, partnerships and compliance.
 
 ---
 
-## 🎯 Project Objective
+## 🚀 Project Vision
 
-The objective of PaisaPop is to combine personal finance management with gamification to encourage smarter spending and saving habits among young adults.
+The vision behind PaisaPop is simple:
 
-This project also explores mobile application development, UI/UX design, backend integration and interactive user experiences.
+**Make financial discipline feel less like a restriction and more like a rewarding journey.**
+
+By combining personal finance tools, gamification and modern UI/UX, PaisaPop aims to encourage young adults to understand their money, build better habits and achieve their financial goals.
 
 ---
 
@@ -173,18 +226,26 @@ This project also explores mobile application development, UI/UX design, backend
 
 **Unnati Mali**
 
-BCA Student | Aspiring Mobile App Developer
+🎓 BCA Student | 💻 Aspiring Mobile App Developer
+
+Passionate about technology, application development, UI/UX design and exploring creative ways to solve everyday problems.
 
 ---
 
 ## 📌 Project Status
 
-🚧 Currently under development.
+🚧 **Currently Under Development**
 
-More features and updates coming soon!
+New features, improvements and updates are on the way!
 
 ---
 
+<div align="center">
+
 ### 💜 PaisaPop
 
-**Your Money. Your Goals. Your Rules.**
+**Spend Smart. Earn Rewards. Live More.**
+
+*Your Money. Your Goals. Your Rules.* ✨
+
+</div>
