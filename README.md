@@ -1,4 +1,4 @@
-# 💸 PaisaPop
+<img width="2440" height="1244" alt="image" src="https://github.com/user-attachments/assets/e8490dc2-3596-44d8-a186-62e652b042a0" /># 💸 PaisaPop
 
 ### ✨ Spend Smart. Earn Rewards. Live More.
 
@@ -11,6 +11,31 @@ From tracking everyday expenses to achieving savings goals, completing financial
 📱 **Android App** &nbsp; | &nbsp; 💻 **Laptop Web Experience** &nbsp; | &nbsp; 🇮🇳 **Made for INR**
 
 ---
+
+---
+
+## 📱 App Screenshots
+
+<p align="center">
+  <i>Explore the PaisaPop experience across five interactive screens.</i>
+</p>
+<p>HOME</p>
+<img width="2477" height="1265" alt="image" src="https://github.com/user-attachments/assets/4a3fb5cb-4df1-4d11-89f2-67ca439e636b" />
+</br></br>
+<p>ACTIVITY</p>
+<img width="2476" height="1253" alt="image" src="https://github.com/user-attachments/assets/49fd9df3-5ec2-43ec-8e58-13ceeef5edc4" />
+</br></br>
+<p>GOALS</p>
+<img width="2495" height="1272" alt="image" src="https://github.com/user-attachments/assets/67214a01-99df-4123-a0ba-55e136928e06" />
+</br></br>
+<p>REWARDS</p>
+<img width="2440" height="1244" alt="image" src="https://github.com/user-attachments/assets/ab9579d3-b213-4bb1-939c-8665c5d7aa48" />
+</br></br>
+<p>PROFILE</p>
+<img width="2022" height="1177" alt="image" src="https://github.com/user-attachments/assets/99fa735e-1f44-440f-8f45-f7cc7b11eebe" />
+</br></br>
+
+
 
 ## 🌟 About the Project
 
