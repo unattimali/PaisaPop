@@ -1,4 +1,3 @@
-<img width="2440" height="1244" alt="image" src="https://github.com/user-attachments/assets/e8490dc2-3596-44d8-a186-62e652b042a0" /># 💸 PaisaPop
 
 ### ✨ Spend Smart. Earn Rewards. Live More.
 
